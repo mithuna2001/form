@@ -1,0 +1,94 @@
+<HTML>
+<head>
+<title>STUDENT REGISTRATION FORM</title>
+</head>
+<body>
+<h2>STUDENT REGISTRATION FORM</h2>
+<form>
+<!--name validation-->
+<label> Enter your name (with intial):</lable><br>
+<input type="type"
+placeholder="Enter name"
+minlenth="3"
+maxlenth="6"
+pattern="[A-Za-z]+"
+title="only letters allowed" required><br><br>
+<!--name validation-->
+<label> Enter your Fathers name:</lable><br>
+<input type="type"
+placeholder="Fathers name"
+minlenth="3"
+maxlenth="6"
+pattern="[A-Za-z]+"
+title="only letters allowed" required><br><br>
+<!--contact number validation-->
+<label> Enter your Contact No:</lable><br>
+<input type="tel"
+placeholder="Contact No(10 digits only)"
+minlenth="3"
+maxlenth="15"
+pattern="[6-9]{1}[0-9]{9}"
+title="Start with 6-9 and enter 10 digits"><br><br>
+<!--contact number validation-->
+<label> Enter your Alternative Contact No:</lable><br>
+<input type="tel"
+placeholder="Alternative No(10 digits only)"
+minlenth="3"
+maxlenth="15"
+pattern="[6-9]{1}[0-9]{9}"
+title="Start with 6-9 and enter 10 digits"><br><br>
+<!--Email validation-->
+<label> Enter your Email Id:</lable><br>
+<input type="email"
+placeholder="Email Id"
+autocomplete="off"required><br><br>
+<!-- address validation-->
+<label> Enter Your Address:</lable><br>
+<input type="tel"
+placeholder="Address"
+minlenth="3"
+maxlenth="15"
+pattern="[A-Za-z]+"
+title="Start with 6-9 and enter 10 digits"><br><br>
+<!-- date of birth validation-->
+<label> Date of Birth:</lable><br>
+<input type="date"
+min="200-01-01"
+max="2025-12-31"
+required><br><br>
+<!-- age validation-->
+<label> Your Age:</lable><br>
+<input type="number"
+min="18"
+max="60"
+step="1"
+required><br><br>
+<!-- Qualification validation-->
+<label> Select Your Qualification :</lable><br>
+<select required>
+<option>BCA</option>
+<option>BAA</option>
+<option>B.COM</option>
+<option>MCA</option>
+</select>
+<br><br>
+<!-- Aadhar no validation-->
+<label>Enter Your Aadhar No :</lable><br>
+<input type="tel"
+placeholder="Aadhar no(12 digits)"
+required>
+<br><br>
+<!--intro validation-->
+<label> Enter your self intro:</lable><br>
+<input type="type"
+placeholder="self intro"
+minlenth="25"
+maxlenth="25"
+pattern="[A-Za-z]+"
+title="only letters allowed" required><br><br>
+<!--submit-->
+<button type="submit">submit</button>&nbsp;&nbsp;&nbsp;&nbsp;
+<!--clear-->
+<button type="reset">clear</button>
+</body>
+</html>
